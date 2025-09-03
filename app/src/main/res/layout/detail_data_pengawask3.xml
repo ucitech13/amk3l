@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:padding="8dp">
+
+    <ScrollView
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:fillViewport="true">
+
+        <android.support.v7.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="4dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:padding="8dp">
+
+                <TextView
+                    android:id="@+id/tvNoPraktek"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textStyle="bold"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Pembelajaran :"/>
+
+                    <TextView
+                        android:id="@+id/tvmateri"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="materi"
+                        android:gravity="end"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Praktikum :"/>
+
+                    <TextView
+                        android:id="@+id/tvpraktikum"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="praktikum"
+                        android:gravity="end"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Kelas :"/>
+
+                    <TextView
+                        android:id="@+id/tvkelas"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="kelas"
+                        android:gravity="end"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Lokasi :"/>
+
+                    <TextView
+                        android:id="@+id/tvlokasi"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="lokas"
+                        android:gravity="end"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Waktu :"/>
+
+                    <TextView
+                        android:id="@+id/tvwaktu"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="waktu"
+                        android:gravity="end"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="16dp">
+
+                    <Button
+                        android:id="@+id/btnAlatK3"
+                        android:layout_width="0dp"
+                        android:layout_height="28dp"
+                        android:layout_weight=".2"
+                        android:text="Alat K3"
+                        android:textColor="@color/colorPutih"
+                        android:background="@color/colorBiru"
+                        android:layout_marginRight="4dp"/>
+
+                    <Button
+                        android:id="@+id/btnPeserta"
+                        android:layout_width="0dp"
+                        android:layout_height="28dp"
+                        android:layout_weight=".2"
+                        android:text="Peserta"
+                        android:textColor="@color/colorPutih"
+                        android:background="@color/colorKuning"
+                        android:layout_marginLeft="4dp"/>
+
+                </LinearLayout>
+
+
+            </LinearLayout>
+        </android.support.v7.widget.CardView>
+
+
+    </ScrollView>
+
+</RelativeLayout>

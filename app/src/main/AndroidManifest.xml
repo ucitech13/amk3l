@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.pln.amk3l">
+
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.CAMERA" />
+
+    <uses-feature android:name="android.hardware.camera" />
+    <uses-feature android:name="android.hardware.camera.autofocus" />
+
+    <supports-screens
+        android:anyDensity="true"
+        android:largeScreens="true"
+        android:normalScreens="true"
+        android:resizeable="true"
+        android:smallScreens="true"
+        android:xlargeScreens="true" />
+
+    <application
+        android:allowBackup="true"
+        android:hardwareAccelerated="false"
+        android:icon="@drawable/amk3l_mobile_icon"
+        android:label="@string/app_name"
+        android:largeHeap="true"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme"
+        android:usesCleartextTraffic="true">
+        <activity
+            android:name=".SplashScreen.SplashScreenActivity"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <provider
+            android:name="android.support.v4.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <activity
+            android:name=".MainActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Login.LoginActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Lapork3l.LaporActivity"
+            android:screenOrientation="portrait" />
+        <activity android:name=".Wv.WvActivity" />
+        <activity
+            android:name=".CetakView.CetakActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".AlatKerja.AlatKerjaActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Rambu.RambuActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".AlatK3.AlatK3Activity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Peserta.PesertaActivity"
+            android:screenOrientation="portrait" />
+        <activity android:name=".DokumenKerja.DokumenKerjaActivity" />
+        <activity android:name=".RekapInspeksiK3L.RekapInspeksiK3lActivity" />
+        <activity android:name=".RekapLaporK3L.RekapLaporK3l" />
+        <activity android:name=".ApprovalPelaksanaInspeksi.ApprovalPelaksanaInspeksiActivity"></activity>
+    </application>
+
+</manifest>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#00A2B9</color>
+    <color name="colorPrimaryDark">#035B71</color>
+    <color name="colorAccent">#FFFF00</color>
+
+    <color name="colorAbuAbu">#e6e6e6</color>
+    <color name="colorAbuBiru">#617e8c</color>
+    <color name="colorAbu">#97b0bc</color>
+    <color name="colorPutih">#fff</color>
+    <color name="colorHitam">#000</color>
+    <color name="colorBiruPLN">#83e5e0</color>
+    <color name="colorBiruGelapPLN">#0f4c75</color>
+    <color name="colorHijauPLN">#8beba5</color>
+    <color name="colorHijauGelapPLN">#01a9b4</color>
+    <color name="colorMerah">#f44437</color>
+    <color name="colorMerahGelap">#e84a5f</color>
+    <color name="background_activity">#f1f2f4</color>
+    <color name="empty">#9E9E9E</color>
+    <color name="colorBiru">#2196F3</color>
+    <color name="colorHijau">#43A047</color>
+    <color name="colorKuning">#ffc93c</color>
+</resources>
